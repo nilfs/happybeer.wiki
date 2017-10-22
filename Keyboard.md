@@ -25,3 +25,11 @@ https://mechanicalkeyboards.com/
 未利用
 
 https://1upkeyboards.com/
+
+# Keebio
+
+IrisのPCBを購入するにの使用
+
+Nyquist・Iris の PCB・Plate/Case を販売している
+
+https://keeb.io/
