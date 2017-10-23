@@ -33,3 +33,10 @@ IrisのPCBを購入するにの使用
 Nyquist・Iris の PCB・Plate/Case を販売している
 
 https://keeb.io/
+
+# WASD
+
+キーキャップを中心とした品揃え。  
+購入したことは無いが、有名そう。
+
+http://www.wasdkeyboards.com/
